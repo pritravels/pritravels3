@@ -1,0 +1,6 @@
+{
+  "name": "PRI Travels — Bespoke Sri Lankan Journeys",
+  "description": "Handcrafted luxury expeditions, colonial tea bungalow retreats, wildlife safaris, and private coastal sanctuaries across Sri Lanka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
